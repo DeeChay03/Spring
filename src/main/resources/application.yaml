@@ -1,0 +1,18 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+      show-sql : true
+      properties :
+        hibermate :
+          format_sql: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: qwer
+    driver-class-name: org.postgresql.Driver
+
+  application:
+    name: JPA
+  server:
